@@ -1,0 +1,77 @@
+project:
+  type: book
+  output-dir: docs
+
+reference-location: margin # footnotes in margin
+link-citations: true       # citations link to references
+number-depth: 2
+
+bibliography: references.bib
+csl: apa.csl
+
+crossref:
+  fig-prefix: Figure
+  tbl-prefix: Table
+  sec-prefix: Section
+
+language:
+  crossref-ch-prefix: Chapter
+  crossref-apx-prefix: Appendix
+
+format:
+  html:
+    theme:
+      light: [flatly, resources/scss/global.scss]
+      dark: [darkly, resources/scss/global.scss]
+
+book:
+  title: "Lab Manual for ManyBabies 6: A Multi-Lab Investigation of Neonatal and Early Imitation"
+  author: "MB6 Leadership Team"
+  date: last-modified
+  repo-url: https://github.com/manybabies/mb6-manual
+  sidebar:
+    style: "docked"
+    footer: license.qmd
+  chapters:
+    - index.qmd
+    - part: general-info.qmd
+      chapters:
+        - lab-overview.qmd
+        - collab-agreement.qmd
+        - contact-info.qmd
+        - project-tracker.qmd
+        - test-dates.qmd
+    - part: getting-started.qmd
+      chapters:
+        - green-lighting.qmd
+        - infant-birth-info.qmd
+        - demographics.qmd
+        - ethics.qmd
+    - part: experiment-overview.qmd
+      chapters:
+        - participants.qmd
+        - apparatus.qmd
+        - procedure.qmd
+        - walkthrough.qmd
+    - part: running-experiment.qmd
+      chapters:
+        - general-lab-practices.qmd
+        - during-data-collection.qmd
+    - part: after-data-collection.qmd
+      chapters:
+        - offline-coding.qmd
+        - data-reporting.qmd
+        - data-submission.qmd
+  appendices:
+    - references.qmd
+  page-footer:
+    left: "ManyBabies 6 Lab Manual"
+    right:
+      - icon: link-45deg
+        href: https://manybabies.org/MB6
+      - icon: envelope
+        href: mailto:mb6@manybabies.org
+      - icon: github
+        href: https://github.com/manybabies/mb6-manual
+      - icon: book
+        href: https://osf.io/preprints/psyarxiv/fe7pj_v1

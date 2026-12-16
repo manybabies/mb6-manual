@@ -1,0 +1,28 @@
+# <i class="fa-solid fa-compass"></i> Lab Participation Overview {#sec-laboverview}
+
+### BEFORE you begin:
+
+-   Read this manual start to finish, including the {{< var link.collaboration >}}
+-   Review the {{< var link.generalmanual >}}, especially the {{< var link.codeofconduct >}} and information regarding [ethical research](https://docs.google.com/document/d/1dZ3sF2UcxvpkfOfKSKFeObTMZRbpUYloMUiPYtZy0ng/edit#heading=h.22i70rxou3ha), [authorship](https://docs.google.com/document/d/1dZ3sF2UcxvpkfOfKSKFeObTMZRbpUYloMUiPYtZy0ng/edit#heading=h.9ty2g48mpe0t), [data sharing](https://docs.google.com/document/d/1dZ3sF2UcxvpkfOfKSKFeObTMZRbpUYloMUiPYtZy0ng/edit#heading=h.aunbjkpwxhf3), and [data use](https://docs.google.com/document/d/1dZ3sF2UcxvpkfOfKSKFeObTMZRbpUYloMUiPYtZy0ng/edit#heading=h.6h67zsyeiveg). By participating in this project, you agree to abide by the terms outlined in these documents. Complete the {{< var link.signup >}}.
+
+### PREPARE study materials:
+
+-   Submit the versions of the Infant and Birth Information Form, Demographic Information form, and your lab's ethics approval to leadership
+-   Set up the experiment in consultation with this lab manual
+-   Create and submit your lab walkthrough and protocol adherence videos
+
+### SIGNAL to leadership team that you are ready to begin testing:
+
+-   Fill out the MB6 Pre-Test Form (to be created) to provide final testing information and let the leadership team know that you are ready for "Green-Lighting"
+-   Do not begin data collection (other than piloting) until your lab has been explicitly given the "Green-Light" to do so by the leadership team.
+
+### COLLECT DATA:
+
+-   Ensure that you have been given the "Green-Light" from the leadership team
+-   Collect your data following the guidelines in the [Running the experiment](#sec-running) section
+
+### SUBMIT DATA:
+
+-   Compile your data files in consultation with [data reporting guidelines](#sec-datareporting)
+-   Submit your data using the MB6 Data Submission Portal (to be created)
+-   Report individual contributions using the MB Contribution Reporting Form (to be created)

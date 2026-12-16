@@ -1,0 +1,39 @@
+# <i class="fa-solid fa-diagram-predecessor"></i> Procedure {#sec-procedure}
+
+Please see pages 16-17 of the *Dev. Sci.* Stage 1 Registered Report and section 1.4 of the supporting information document for details on the procedure. We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Procedure (p. 16)"}
+
+{{< include registered-report/procedure.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Stimuli and Burst-Pause Test Procedure (pp. 16–17)"}
+
+{{< include registered-report/stimuli.md >}}
+
+![](images/rr-fig2-burst-pause.png){fig-alt="Timeline of two 90-second test periods, each alternating 15 seconds of gesture with 15 seconds of passive face."}
+
+{{< include registered-report/fig2.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Specialty Procedures (p. 17)"}
+
+{{< include registered-report/specialty.md >}}
+
+**Endnote 5.**
+
+{{< include registered-report/endnote-5.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Infant Acclimation to Test Cubicle (Supporting Information 1.4)"}
+
+{{< include registered-report/si-1-4.md >}}
+
+{{< include registered-report/_source.md >}}
+:::

@@ -1,0 +1,3 @@
+# <i class="fa-solid fa-clipboard-check"></i> During Data Collection {#sec-duringcollection}
+
+We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future, concerning how to handle infant deviations from State 4 (due to fussiness, crying, etc.) or parental/third party interference that disrupts the structured test periods.

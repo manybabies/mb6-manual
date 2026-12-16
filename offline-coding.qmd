@@ -1,0 +1,84 @@
+# <i class="fa-solid fa-laptop-code"></i> Offline Video Coding {#sec-offlinecoding}
+
+## Scoring of Infant State from Video Review
+
+Please see pages 13-14 and 20 of the *Dev. Sci.* Stage 1 Registered Report and sections 1.1, and 4 of the Supporting Information document for details on scoring of infant state from video review. We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Exclusionary Criteria (pp. 13–14)"}
+
+{{< include registered-report/exclusion.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Researcher and coder training (p. 20)"}
+
+{{< include registered-report/training.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Scoring of Infant State from Video Review (Supporting Information 1.1)"}
+
+{{< include registered-report/si-1-1.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Notation Format for Recording Infant State (Supporting Information 4.2)"}
+
+{{< include registered-report/si-4-2.md >}}
+
+![](images/rr-si-state-notation.png){fig-alt="Example timeline from 0 to 90 seconds in 15-second intervals, coded State 4 except for a State 5 episode of 37 seconds from 38 to 75 seconds."}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note title="note"}
+Definitions of infant states 1–6 are in Supporting Information 4.1 of the {{< var link.stage1rr >}} (p. S5). They are not reproduced here because they are quoted verbatim from Brazelton and Nugent's (2011) copyrighted manual.
+:::
+
+## Exclusionary Criteria from Video Review
+
+Please see pages 13-14 and 20 of the *Dev. Sci.* Stage 1 Registered Report and section 1.2 of the Supporting Information document for further details on exclusionary criteria. We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Exclusionary Criteria (pp. 13–14)"}
+
+{{< include registered-report/exclusion.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Researcher and coder training (p. 20)"}
+
+{{< include registered-report/training.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Details About Exclusionary Criteria (Supporting Information 1.2)"}
+
+{{< include registered-report/si-1-2.md >}}
+
+[Table S1 is a blank template for exclusion counts and is omitted here.]
+
+{{< include registered-report/_source.md >}}
+:::
+
+## Behavioral Scoring and Reliability
+
+Please see pages 18-20 of the *Dev. Sci.* Stage 1 Registered Report for details on behavioral scoring and reliability. We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Behavioral Scoring and Reliability (pp. 18–19)"}
+
+{{< include registered-report/scoring.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Researcher and coder training (p. 20)"}
+
+{{< include registered-report/training.md >}}
+
+{{< include registered-report/_source.md >}}
+:::

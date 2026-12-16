@@ -1,0 +1,7 @@
+# <i class="fa-solid fa-square-up-right"></i> After Data Collection {#sec-aftercollection .unnumbered}
+
+This section provides information for offline coding, data reporting, data formatting, and data submission.
+
+-   @sec-offlinecoding
+-   @sec-datareporting
+-   @sec-datasubmission

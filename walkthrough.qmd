@@ -1,0 +1,17 @@
+# <i class="fa-solid fa-clapperboard"></i> Virtual Lab Walkthrough and Protocol Adherence Videos {#sec-walkthrough}
+
+Please see pages 19-20 of the *Dev. Sci.* Stage 1 Registered Report for details on the virtual lab walkthrough and protocol adherence videos. We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Many-Labs Coordination of Procedures and Quality Checks (p. 19)"}
+
+{{< include registered-report/coordination.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Researcher and coder training (p. 20)"}
+
+{{< include registered-report/training.md >}}
+
+{{< include registered-report/_source.md >}}
+:::

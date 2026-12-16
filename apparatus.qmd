@@ -1,0 +1,35 @@
+# <i class="fa-solid fa-video"></i> Testing Environment and Apparatus {#sec-apparatus}
+
+Please see pages 14-15 of the *Dev. Sci.* Stage 1 Registered Report and section 1.3 of the supporting information document for details on testing environment and apparatus. We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Test Environment and Apparatus (pp. 14–15)"}
+
+{{< include registered-report/environment.md >}}
+
+![](images/rr-fig1-test-cubicle.png){fig-alt="Overhead diagram of the three-sided test cubicle showing the infant facing the experimenter, with spotlight, timer display and camera 2 behind the infant and camera 1 behind the background panel."}
+
+{{< include registered-report/fig1.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Timing (p. 15)"}
+
+{{< include registered-report/timing.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Infant Postural Support (p. 15)"}
+
+{{< include registered-report/postural-support.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Test Environment and Apparatus (Supporting Information 1.3)"}
+
+{{< include registered-report/si-1-3.md >}}
+
+{{< include registered-report/_source.md >}}
+:::

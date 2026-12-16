@@ -1,0 +1,10 @@
+# <i class="fa-solid fa-scale-balanced"></i> Ethics Approval {#sec-ethics}
+
+Please see pages 11-12 of the *Dev. Sci.* Stage 1 Registered Report for details on ethics and privacy safeguards. Since local oversight committees may maintain distinct policies, we plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Ethics and Privacy Safeguards (pp. 11–12)"}
+
+{{< include registered-report/ethics.md >}}
+
+{{< include registered-report/_source.md >}}
+:::

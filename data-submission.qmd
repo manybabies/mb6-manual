@@ -1,0 +1,5 @@
+# <i class="fa-solid fa-cloud-arrow-up"></i> Data Submission {#sec-datasubmission}
+
+For example, please upload the completed Participant Information using the MB6 Data Submission Portal (to be created). Use the following naming convention for your Participant Information: `mb6_YourLabID_participant-data.csv`. We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+**THANK YOU FOR BEING A PART OF MANYBABIES 6!**

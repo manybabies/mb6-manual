@@ -1,0 +1,1 @@
+Figure 1 | Test cubicle used to maximize infant attention to the stimulus. The gray background provides a homogenous surround. Spotlight illuminates the experimenter’s face. Camera 2 is elevated above the height of the infant’s head and facing the experimenter.

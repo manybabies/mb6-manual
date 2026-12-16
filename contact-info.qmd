@@ -1,0 +1,7 @@
+# <i class="fa-solid fa-link"></i> Contact Information and Important Links {#sec-contactinfo}
+
+::: {.callout-note title="email"}
+General Inquiries: {{< var email.support >}}
+:::
+
+Important Links: Before the lab manual becomes finalized, we will include a list of links here to support navigation.

@@ -1,0 +1,9 @@
+.DS_Store
+/.quarto/
+*.docx
+.Rproj.user
+.Rhistory
+scripts/report.pdf
+__pycache__/
+**/*.quarto_ipynb
+.claude/

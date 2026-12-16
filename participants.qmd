@@ -1,0 +1,28 @@
+# <i class="fa-solid fa-baby"></i> Participants and recruitment {#sec-participants}
+
+Please see pages 12-14 of the *Dev. Sci.* Stage 1 Registered Report for details on participants and recruitment. We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Participants (p. 12)"}
+
+{{< include registered-report/participants.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Eligibility Criteria for Recruitment to the Study (pp. 12–13)"}
+
+{{< include registered-report/eligibility.md >}}
+
+**Endnote 4.**
+
+{{< include registered-report/endnote-4.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Exclusionary Criteria (pp. 13–14)"}
+
+{{< include registered-report/exclusion.md >}}
+
+{{< include registered-report/_source.md >}}
+:::

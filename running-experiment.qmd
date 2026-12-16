@@ -1,0 +1,6 @@
+# <i class="fa-solid fa-person-running"></i> Running the Experiment {#sec-running .unnumbered}
+
+This section explains more detail in regard to running the experiment.
+
+-   @sec-genlab
+-   @sec-duringcollection

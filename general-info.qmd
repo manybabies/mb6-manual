@@ -1,0 +1,9 @@
+# <i class="fa-solid fa-circle-info"></i> General Information {#sec-generalinfo .unnumbered}
+
+This section includes contact info, important links, data collection start and end dates, and the list of steps each lab must take to successfully collect and contribute data for **MB6.**
+
+-   @sec-laboverview
+-   @sec-collaboration
+-   @sec-contactinfo
+-   @sec-tracker
+-   @sec-testdates

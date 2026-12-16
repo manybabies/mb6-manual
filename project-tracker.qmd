@@ -1,0 +1,3 @@
+# <i class="fa-solid fa-table-list"></i> MB6 Project Tracker {#sec-tracker}
+
+This tracking resource will be finalized with support from Heidi (refer to the {{< var link.mb5tracker >}} to see an example).

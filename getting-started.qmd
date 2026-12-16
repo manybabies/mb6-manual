@@ -1,0 +1,12 @@
+# <i class="fa-solid fa-play"></i> Getting Started {#sec-gettingstarted .unnumbered}
+
+This section covers some basic aspects of the project and steps that your lab will need to complete **BEFORE you set up and run the experiment**.
+
+-   @sec-greenlight
+-   @sec-infantbirth
+-   @sec-demographics
+-   @sec-ethics
+
+::: {.callout-note title="important"}
+All labs (regardless of experience) must complete the Green-Lighting process outlined in the following sections and be given EXPLICIT approval by the leadership team to begin official data collection.
+:::

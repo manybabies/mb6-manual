@@ -1,0 +1,11 @@
+# <i class="fa-solid fa-calendar"></i> Data Collection Period {#sec-testdates}
+
+Do not begin data collection for MB6 until the leadership team gives your lab the "Green-Light". MB6 data collection is scheduled to run between the following dates:
+
+Start Period: TBD
+
+End Period: TBD
+
+It is essential that all participating labs do their best to collect data prior to the end date. However, we understand that there may be disruptions to data collection for various reasons.
+
+Labs may join MB6 data collection any time during the data collection period, provided they commit to completing data collection by the specified end date, and obtain a formal "Green Light" for testing from the leadership team.

@@ -1,0 +1,1 @@
+[…] Caregivers will be asked to fill out questionnaires pertaining to family demographics and the infant’s health and medical history (modeled after Singh et al., 2024, see Supporting Information, Section 3), although we expect that some sites and IRBs will not allow the collection of some demographic information.

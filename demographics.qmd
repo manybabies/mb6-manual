@@ -1,0 +1,10 @@
+# <i class="fa-solid fa-clipboard-list"></i> Demographic Information Form {#sec-demographics}
+
+Please see section 3.2 of the *Dev. Sci.* Supporting Information document for the details on the Demographic Information Form for MB6. We might also want to consider additional items from the template(s) created by the MB-Demographics group [see @Singh2024, for more information on the development of the template]. We plan to hold a meeting to discuss this form with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Demographic Information (Supporting Information 3.2)"}
+
+{{< include registered-report/si-3-2.md >}}
+
+{{< include registered-report/_source.md >}}
+:::

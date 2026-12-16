@@ -1,0 +1,8 @@
+# <i class="fa-solid fa-gear"></i> Setting up the Experiment {#sec-setup .unnumbered}
+
+This section explains the experimental method in detail. Please follow the instructions as closely as possible, and report any pre-data collection issues and/or deviations from the protocol using the MB6 Issue Tracking and Support Request Form (to be created). Please refer to the {{< var link.mb5issue >}} to see an example.
+
+-   @sec-participants
+-   @sec-apparatus
+-   @sec-procedure
+-   @sec-walkthrough

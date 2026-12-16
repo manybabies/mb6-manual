@@ -1,0 +1,3 @@
+# <i class="fa-solid fa-handshake"></i> ManyBabies 6 Collaboration Agreement {#sec-collaboration}
+
+All ManyBabies projects have a Collaboration Agreement, which is a document that outlines the anticipated products, roles and responsibilities, and planned authorship model for publications. This agreement is intended to provide clarity and transparency for all contributors. If you have questions about this agreement or would like to suggest an amendment, please [contact the leadership team.]({{< var email.mailto >}}) Click here to access the {{< var link.collaboration >}}.

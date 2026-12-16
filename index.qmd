@@ -1,0 +1,37 @@
+::: {layout="[ [1,1] ]"}
+<a href="https://manybabies.org/" target="_blank"><img src="images/mb-logo.png" alt="ManyBabies" width="260px"/></a>
+
+<a href="https://manybabies.org/MB6" target="_blank"><img src="images/mb6-logo.png" alt="ManyBabies 6" width="260px"/></a>
+:::
+
+# Preface {#sec-preface .unnumbered}
+
+::: {.callout-note title="note"}
+**This is a draft.** This website was built by Claude Opus 5.5 from the MB6 team's draft lab manual. The manual text is the team's own; blue boxes quote the {{< var link.stage1rr >}}.
+:::
+
+This manual provides the protocol required to participate in ManyBabies 6. The content is organized into five primary sections:
+
+1.  [General Information](#sec-generalinfo)
+2.  [Getting Started](#sec-gettingstarted)
+3.  [Setting Up the Experiment](#sec-setup)
+4.  [Running the Experiment](#sec-running)
+5.  [After Data Collection](#sec-aftercollection)
+
+## Feedback & Contributions
+
+We welcome feedback from participating laboratories. If you identify any errors or wish to propose edits or improvements, please contact the project team directly at {{< var email.support >}}.
+
+## ManyBabies 6 Project Overview
+
+Classic theory in developmental science holds that the imitation of facial gestures is a late developing capacity in human infancy. @meltzoff1977 reported that 12- to 21-day-old infants imitate facial and manual gestures, theorizing that young infants can recognize cross-modal correspondences between observed and performed actions and suggesting that early imitation plays a role in social learning from other people. Subsequent studies yielded mixed findings and alternative interpretations have been proposed. Thus, whether young infants can imitate adult gestures remains a debated question. As part of the ManyBabies consortium, a large-scale collaborative network in developmental science, we tested whether very young infants (14--28 and 40--54 days old) demonstrate facial imitation using a protocol that was standardized for use across multiple independent laboratories. In a within-subjects design, infants saw mouth-opening and tongue-protrusion gestures in randomized order, presented by the same experimenter at the same distance and rate; responses were videorecorded for later behavioral scoring.
+
+The following sections detail the requirements for preparing your laboratory, executing the experimental protocol, and submitting data to the leadership team. Thank you for your collaboration and participation in this initiative.
+
+## Acknowledgments
+
+Portions of this manual were adapted from lab manuals developed by the ManyBabies 1, ManyBabies 2, ManyBabies 3, ManyBabies 4, and ManyBabies 5 project teams. Certain style elements and structural templates were adapted from *Experimentology* [@experimentology2025].
+
+## License
+
+This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/). Passages and figures quoted from the registered report [@meltzoff2026] are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

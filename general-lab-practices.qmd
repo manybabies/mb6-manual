@@ -1,0 +1,35 @@
+# <i class="fa-solid fa-flask"></i> General Lab Practices {#sec-genlab}
+
+Please see page 17 and 20 of the *Dev. Sci.* Stage 1 Registered Report and sections 1.3 and 1.4 of the Supporting Information document for details on general lab practices. We plan to hold a meeting to discuss this section with stakeholders/collaborators in the near future.
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Specialty Procedures (p. 17)"}
+
+{{< include registered-report/specialty.md >}}
+
+**Endnote 5.**
+
+{{< include registered-report/endnote-5.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Researcher and coder training (p. 20)"}
+
+{{< include registered-report/training.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Test Environment and Apparatus (Supporting Information 1.3)"}
+
+{{< include registered-report/si-1-3.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
+
+::: {.callout-note .registered-report collapse="true" title="Registered report: Infant Acclimation to Test Cubicle (Supporting Information 1.4)"}
+
+{{< include registered-report/si-1-4.md >}}
+
+{{< include registered-report/_source.md >}}
+:::
